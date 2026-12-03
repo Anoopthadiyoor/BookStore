@@ -74,7 +74,7 @@ function Header() {
               {/* Profile Link */}
               <Link to={`/profile/${userId}`} className='flex items-center text0gray-100 text-sm px-3 py-2' > <GoGear className='me-1' /> Profile </Link>
               {/* Logout Button */}
-              <button className='flex items-center text-gray-600 text-sm px-3 py-2 '><AiOutlinePoweroff className='me-1' /> Logout</button>
+              <button onClick={logout} className='flex items-center text-gray-600 text-sm px-3 py-2 '><AiOutlinePoweroff className='me-1' /> Logout</button>
             </div>}
           </div>}
         </div>

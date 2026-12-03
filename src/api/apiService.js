@@ -1,7 +1,6 @@
 import axiosInstance from "../api/axioInstance"
 
 
-
 const apiService = async (httpMethod,url,reqBody,reqHeader)=>{
     const reqConfig = {
         method:httpMethod,

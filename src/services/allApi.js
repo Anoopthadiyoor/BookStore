@@ -1,8 +1,6 @@
 import apiService from "../api/apiService";
 
 //registerApi: called by auth componen when register buton clicked 
-
-
 export const registerAPI=async(userData)=>{
     return await apiService("POST",'/register',userData)
 }
